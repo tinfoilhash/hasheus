@@ -1,6 +1,6 @@
 {
   "name": "@tinfoilhash/hasheus",
-  "version": "2.1.0",
+  "version": "2.2.0",
   "private": true,
   "description": "verify any file with signatures from people you trust",
   "bugs": "https://github.com/tinfoilhash/hasheus/issues",
