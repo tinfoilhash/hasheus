@@ -8,7 +8,8 @@
     "release": true,
     "releaseName": "v${version}"
   },
-  "npm": {
-    "publish": false
-  }
+  "hooks": {
+    "after:bump": "vp pm version ${version} -- --no-git-tag-version"
+  },
+  "npm": false
 }
